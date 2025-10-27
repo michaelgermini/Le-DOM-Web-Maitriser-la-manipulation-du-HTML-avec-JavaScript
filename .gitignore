@@ -1,0 +1,41 @@
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Node modules (if any)
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Environment files
+.env
+.env.local
+
+# Git files (already tracked)
+!.gitignore
+
+# Markdown specific (keep these)
+!*.md
+
+# Keep all assets
+!assets/
+
+# Documentation
+!*.md
+!README.md
+!LICENSE*
